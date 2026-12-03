@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Nuestra Promoción 2026</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        
+    /* FONDO DE LA PAGINA */
+    body {
+        background-color: #10101D;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        color: white;
+    }
+
+    /* TITULO PRINCIPAL */
+    header {
+        text-align: center;
+        padding: 25px;
+    }
+
+    h1 {
+        color: #F5C842;
+        font-size: 38px;
+        text-shadow: 2px 2px 8px purple;
+    }
+
+    header h2 {
+        color: #E879F9;
+        font-size: 25px;
+    }
+
+    /* TEXTO ANIMADO */
+    marquee {
+        background-color: #302044;
+        color: #FFD700;
+        padding: 15px;
+        font-size: 20px;
+    }
+
+    /* SUBTITULO */
+    .subtitulo {
+        text-align: center;
+        color: #55D6FF;
+        font-size: 28px;
+    }
+
+    /* GALERIA */
+    .galeria {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    /* TARJETAS DE FOTOS */
+    .foto {
+        background-color: #24243A;
+        width: 250px;
+        padding: 12px;
+        border-radius: 15px;
+        text-align: center;
+
+        box-shadow: 0 5px 20px
+        rgba(180, 80, 255, 0.35);
+
+        transition: 0.4s;
+    }
+
+    /* IMAGENES */
+    .foto img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    /* EFECTO AL PASAR EL MOUSE */
+    .foto:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 25px
+        rgba(0, 200, 255, 0.6);
+    }
+
+    /* TITULOS DE FOTOS */
+    .foto h3 {
+        color: #FFD166;
+        font-size: 20px;
+    }
+
+    /* DESCRIPCIONES */
+    .foto p {
+        color: #D6D6E8;
+        font-size: 14px;
+    }
+
+    /* PIE DE PAGINA */
+    footer {
+        background-color: #302044;
+        text-align: center;
+        padding: 15px;
+        color: #E879F9;
+    }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>NUESTRA PROMOCIÓN 2026</h1>
+    <h2>"Generación de Éxitos"</h2>
+</header>
+
+<marquee>
+    ✨ Unidos por siempre - Recuerdos inolvidables -
+    ¡Somos la Promoción 2026! ✨
+</marquee>
+
+<h3 class="subtitulo">Nuestra Galería de Recuerdos</h3>
+
+<div class="galeria">
+
+    <div class="foto">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600"
+        alt="Grupo de amigos">
+        <h3>Días inolvidables</h3>
+        <p>Momentos que quedarán en nuestra memoria.</p>
+    </div>
+
+    <div class="foto">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600"
+        alt="Estudiantes">
+        <h3>Amigos para siempre</h3>
+        <p>Compartiendo risas y grandes aventuras.</p>
+    </div>
+
+    <div class="foto">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600"
+        alt="Graduación">
+        <h3>Nuestra graduación</h3>
+        <p>El comienzo de nuevos sueños y metas.</p>
+    </div>
+
+    <div class="foto">
+        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600"
+        alt="Amigos">
+        <h3>Unidos por siempre</h3>
+        <p>Una promoción, mil recuerdos.</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 - Promoción Generación de Éxitos</p>
+    <p>¡Siempre estaremos unidos!</p>
+</footer>
+
+</body>
+</html>
